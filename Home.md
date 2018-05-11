@@ -59,3 +59,8 @@ Ladders probably should have following point of integrations
 ## Bot developer apps
 Not clear if something needed here, but want to place this here, as catch for ideas of other people.
 - Notification about bot crash (received from ladder)
+
+# CLI features
+- list of bots
+- download bot
+- upload bot 
