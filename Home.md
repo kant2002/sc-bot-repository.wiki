@@ -12,6 +12,7 @@ This repository is to capture discussion related to provide unified bot reposito
 - Author information (name and email)
 - Contributors
 - Country
+- Races supported (Could be more then one)
 - Org affiliation
 - Binary files
 - specify link to source code/upload source code
