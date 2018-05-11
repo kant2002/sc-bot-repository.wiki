@@ -20,6 +20,7 @@ This repository is to capture discussion related to provide unified bot reposito
 - Language/Runner
 - Supported OS (XP, Win7, Win10, Wine)
 - Custom launcher scripts
+- Libraries used (BWEM, BWEB, BWTA, FAP)
 
 ## Query bots
 List of all bots should be queried by following parameters
@@ -32,6 +33,7 @@ List of all bots should be queried by following parameters
 Bot author should be able to restrict operations of his bot which he don't want to make public.
 - Restrict which ladders could see binaries
 - Restrict downloading binaries to public
+- Temporary restriction bot from participation in the ladders (?)
 
 ## Provide UI for the bot authors
 - CLI for operating of the registry
@@ -41,3 +43,16 @@ Bot author should be able to restrict operations of his bot which he don't want 
 - Provide authorization via Google, Facebook, email in the web interface
 - Provide authorization via key in the CLI 
 
+# Integration with other systems
+There should be integration with other systems:
+- Ladders
+- Bot developer apps
+
+## Ladders
+Ladders probably should have following point of integrations
+- Notification about bot version upload
+- Notification about bot privacy settings changed.
+- Notification about bot removal
+
+## Bot developer apps
+Not clear if something needed here, but want to place this here, as catch for ideas of other people.
