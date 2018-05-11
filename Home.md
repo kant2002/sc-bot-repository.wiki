@@ -32,3 +32,12 @@ List of all bots should be queried by following parameters
 Bot author should be able to restrict operations of his bot which he don't want to make public.
 - Restrict which ladders could see binaries
 - Restrict downloading binaries to public
+
+## Provide UI for the bot authors
+- CLI for operating of the registry
+- Web UI for operating of the bot via UI
+
+## Authorization
+- Provide authorization via Google, Facebook, email in the web interface
+- Provide authorization via key in the CLI 
+
