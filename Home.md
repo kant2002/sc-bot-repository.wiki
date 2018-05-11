@@ -15,7 +15,7 @@ This repository is to capture discussion related to provide unified bot reposito
 - Org affiliation
 - Binary files
 - specify link to source code/upload source code
-- type of bot 
+- type of bot (CPP EXE, CPP DLL, Proxy, BWmirror)
 - version of BWAPI (3.7.5, 4.1.2, 4.2.0)
 - Language/Runner
 - Supported OS (XP, Win7, Win10, Wine)
