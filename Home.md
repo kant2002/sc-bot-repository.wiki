@@ -23,6 +23,25 @@ This repository is to capture discussion related to provide unified bot reposito
 - Custom launcher scripts
 - Libraries used (BWEM, BWEB, BWTA, FAP)
 
+
+Team name (e.g. "Facebook" or "FAIR" or "Chris Coxe")
+Team manager's full name (should only exactly one of the contributors).
+For each contributor:
+- Full name
+- E-mail (hide this from the public by default?)
+- Handles/nicknames (optional)
+- Country (optional)
+- Org Affiliation (or "Independent" if none)
+- Dept/lab of Org Affiliation (if applicable)
+- Occupation(s) (optional), e.g. Undergraduate, Graduate, Postgraduate student, Researcher, Software Developer/Engineer.
+- CIG cash prize eligibility (optional), e.g. Student, Young Professional, Public. Note that CIG only awards cash prizes to students and young professionals.
+Probability weight for each bots/versions/races, e.g. Simon Prins only has one bot so he might configure 9 for Protoss, 1 for Terran.
+List of bots/versions, including for each bot/version:
+- Bot name, e.g. "CherryPi", "PurpleWave", "CherryPi-AIIDE2017"
+- Official version name, if any, e.g. for "CherryPi-AIIDE2017" it would be "AIIDE2017"
+- Player name, which defaults to the Bot name (e.g. for bot name "CherryPi-AIIDE2017" they could decide whether the bot's player name seen by opponents is "CherryPi" or "CherryPi-AIIDE2017". After the bot has played a game, this not allowed to be changed.
+- Require full disclosure on 3rd party codebases or libraries the bot is based on or has borrowed from or uses.
+
 ## Query bots
 List of all bots should be queried by following parameters
 - OS supported
