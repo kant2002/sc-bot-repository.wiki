@@ -53,6 +53,8 @@ Ladders probably should have following point of integrations
 - Notification about bot version upload
 - Notification about bot privacy settings changed.
 - Notification about bot removal
+- Endpoint for notify about bot crash
 
 ## Bot developer apps
 Not clear if something needed here, but want to place this here, as catch for ideas of other people.
+- Notification about bot crash (received from ladder)
